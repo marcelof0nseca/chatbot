@@ -132,6 +132,14 @@ começar do zero: pare o back-end com **Ctrl + C** e apague a pasta `data/`.
 ./mvnw test          # Linux e macOS
 ```
 
+### WhatsApp de verdade (opcional)
+
+Sem configuração nenhuma, o Tino atende pelo simulador. Para conversar com ele
+pelo WhatsApp, com o número de teste gratuito da Meta, siga
+[docs/whatsapp.md](docs/whatsapp.md): criar o App na Meta, subir o back-end com
+as variáveis `WHATSAPP_*` e abrir um túnel com o ngrok. Token e chave secreta
+ficam só em variáveis de ambiente, nunca no repositório.
+
 ### API
 
 | Endereço | O que é |
@@ -145,6 +153,7 @@ começar do zero: pare o back-end com **Ctrl + C** e apague a pasta `data/`.
 | `GET /api/atendentes` | A equipe que pode assumir casos, em ordem alfabética |
 | `POST /api/simulador/mensagens` | Uma mensagem do cliente e a resposta do Tino. Corpo `{"telefone", "nome", "texto"}`. A resposta traz `opcoes`, as respostas prontas da pergunta do Tino, que viram botões. É a mesma porta de entrada que o WhatsApp vai usar |
 | `GET /api/simulador/conversa?telefone={telefone}` | A conversa em andamento de um telefone, como o cliente a vê |
+| `GET` e `POST /webhook/whatsapp` | Só com o WhatsApp ligado: a Meta confirma o webhook e entrega as mensagens e os avisos de entrega. Ver [docs/whatsapp.md](docs/whatsapp.md) |
 | `/h2-console` | Console do banco. JDBC URL `jdbc:h2:file:./data/chatbotdb`, usuário `sa`, senha vazia |
 
 Detalhes do painel em [painel/README.md](painel/README.md).
@@ -198,6 +207,8 @@ abaixo do limite de confiança, nenhum caminho do código devolve conteúdo da b
 | [docs/modelo-de-dados.md](docs/modelo-de-dados.md) | Dicionário de dados das 11 tabelas (7 já no código, 4 planejadas) e como o contexto da conversa é salvo |
 | [docs/schema.sql](docs/schema.sql) | DDL executável, validado em H2 |
 | [docs/transferencia.md](docs/transferencia.md) | Transferência de caso: critérios de aceite, regras adotadas e contrato da API |
+| [docs/fluxos-guiados.md](docs/fluxos-guiados.md) | Atendimento guiado: os fluxos, os critérios de aceite e como o contexto da conversa é guardado |
+| [docs/whatsapp.md](docs/whatsapp.md) | Como ligar o WhatsApp de verdade, pela Cloud API da Meta, e como a integração funciona |
 | [docs/Wireframe-Tino-Grupo10.pdf](docs/Wireframe-Tino-Grupo10.pdf) | Wireframe v1, baixa fidelidade, das 9 telas |
 | [docs/Wireframe-Tino-Grupo10-v2.pdf](docs/Wireframe-Tino-Grupo10-v2.pdf) | Wireframe v2, média fidelidade, das Telas 6 e 7 com todos os estados |
 
