@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tino | O atendimento da WXN pelo WhatsApp</title>
+  <meta name="description" content="O Tino atende os clientes da WXN pelo WhatsApp: responde as dúvidas frequentes, conduz os casos comuns e passa para a equipe o que precisa de uma pessoa, com um resumo pronto.">
+  <meta name="theme-color" content="#f6f8fb">
+  <link rel="canonical" href="https://tino-grupo10.onrender.com/conheca.html">
+  <link rel="icon" href="img/tino.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Tino">
+  <meta property="og:title" content="Tino | O cliente conta uma vez. O Tino cuida do resto.">
+  <meta property="og:description" content="O assistente da WXN no WhatsApp: conduz os casos comuns e entrega à equipe o que precisa de uma pessoa, com um resumo pronto.">
+  <meta property="og:url" content="https://tino-grupo10.onrender.com/conheca.html">
+  <meta property="og:image" content="https://tino-grupo10.onrender.com/img/og-tino.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="O celular de um cliente conversando com o Tino e, ao lado, o painel da equipe com o caso na fila.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Instrument+Serif&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/conheca.css?v=1">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <a class="logo" href="conheca.html" aria-label="Tino, página inicial">
+      <img src="img/tino.png" alt="" width="32" height="32">
+      <span>Tino</span>
+    </a>
+    <nav class="topo-links" aria-label="Seções">
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#perguntas">Perguntas</a>
+      <a href="index.html">Painel da equipe</a>
+    </nav>
+    <a class="botao botao-pequeno" href="simulador.html">Conversar com o Tino</a>
+  </header>
+
+  <main id="conteudo">
+    <section class="abertura" aria-labelledby="titulo">
+      <h1 id="titulo">O cliente conta uma vez. O&nbsp;Tino cuida do resto.</h1>
+      <div class="abertura-texto">
+        <p>O Tino é o assistente da WXN no WhatsApp. Ele responde as dúvidas frequentes, conduz os casos mais comuns e passa para a equipe o que precisa de uma pessoa, com um resumo pronto.</p>
+        <div class="acoes">
+          <a class="botao" href="simulador.html">Conversar com o Tino</a>
+          <a class="botao-texto" href="#como-funciona">Ver um atendimento</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- A simulacao: o celular do cliente e o painel da equipe, lado a lado.
+         Os textos do Tino sao os do fluxo "Produto com defeito" (TinoConfig). -->
+    <section class="demonstracao" id="como-funciona" aria-labelledby="demonstracao-titulo">
+      <div class="demonstracao-cabeca">
+        <h2 id="demonstracao-titulo">Um atendimento do começo ao fim</h2>
+        <p>Um cliente avisa que o pedido chegou quebrado. Acompanhe a conversa no celular dele e o caso chegando ao painel da equipe.</p>
+      </div>
+
+      <div class="cena" id="cena">
+        <div class="monitor" aria-hidden="true">
+          <div class="monitor-moldura">
+            <div class="navegador"><span class="endereco">tino-grupo10.onrender.com</span></div>
+            <div class="tela" id="tela">
+
+              <div class="vista vista-fila" id="vista-fila">
+                <div class="p-barra">
+                  <span class="p-marca"><img src="img/tino.png" alt="" width="24" height="24"><b>Tino</b><span class="p-marca-sub">Painel de atendimento da WXN</span></span>
+                  <span class="p-quem"><span class="p-quem-rotulo">Atendendo como</span><span class="p-select">Ana Lima</span></span>
+                </div>
+                <div class="p-aviso" id="p-aviso">Caso de ••• 5172 assumido por Ana Lima. <u id="p-abrir">Abrir conversa</u></div>
+                <div class="p-rolagem" id="p-rolagem">
+                  <div class="p-pagina">
+                    <div class="p-titulo"><b>Fila de atendimento</b><span class="p-botao-sec">Atualizar</span></div>
+
+                    <p class="p-grupo">Meus casos <span class="p-contagem" id="p-meus-conta">0</span></p>
+                    <div class="p-pilha">
+                      <p class="p-vazio" id="p-meus-vazio">Nenhum caso com você agora. Assuma um caso da fila abaixo.</p>
+                      <ul class="p-casos p-meus" id="p-meus">
+                        <li class="p-caso p-caso-meu">
+                          <span class="p-espera"><b>&lt;1</b>min</span>
+                          <span class="p-corpo"><span class="p-topo"><b>••• 5172</b>O cliente pediu um atendente</span><span class="p-previa">“Produto com defeito · Pedido: 104827 · Problema: Chegou quebrado ou amassado ·…”</span></span>
+                          <span class="p-acao"><span class="p-botao">Abrir conversa</span></span>
+                        </li>
+                      </ul>
+                    </div>
+
+                    <p class="p-grupo">Aguardando <span class="p-contagem" id="p-aguardando-conta">3</span></p>
+                    <ul class="p-casos">
+                      <li class="p-caso">
+                        <span class="p-espera p-longa"><b>41</b>min</span>
+                        <span class="p-corpo"><span class="p-topo"><b>••• 4821</b>O Tino não teve certeza da resposta</span><span class="p-previa">“o cupom BLACK30 não aplicou no meu carrinho e a cobrança veio dobrada”</span></span>
+                        <span class="p-acao"><span class="p-link">Ver conversa</span><span class="p-botao">Assumir</span></span>
+                      </li>
+                      <li class="p-caso">
+                        <span class="p-espera"><b>24</b>min</span>
+                        <span class="p-corpo"><span class="p-topo"><b>••• 1190</b>O cliente pediu um atendente</span><span class="p-previa">“quero falar com um atendente”</span></span>
+                        <span class="p-acao"><span class="p-link">Ver conversa</span><span class="p-botao">Assumir</span></span>
+                      </li>
+                      <li class="p-caso">
+                        <span class="p-espera"><b>9</b>min</span>
+                        <span class="p-corpo"><span class="p-topo"><b>••• 7735</b>Chegou fora do expediente</span><span class="p-previa">“preciso cancelar uma compra”</span></span>
+                        <span class="p-acao"><span class="p-link">Ver conversa</span><span class="p-botao">Assumir</span></span>
+                      </li>
+                      <li class="p-caso p-caso-novo" id="p-novo">
+                        <span class="p-espera"><b>&lt;1</b>min</span>
+                        <span class="p-corpo"><span class="p-topo"><b>••• 5172</b>O cliente pediu um atendente</span><span class="p-previa" id="p-novo-previa">“Produto com defeito · Pedido: 104827 · Problema: Chegou quebrado ou amassado ·…”</span></span>
+                        <span class="p-acao"><span class="p-link">Ver conversa</span><span class="p-botao" id="p-assumir">Assumir</span></span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="vista vista-conversa" id="vista-conversa">
+                <div class="p-barra">
+                  <span class="p-marca"><img src="img/tino.png" alt="" width="24" height="24"><b>Tino</b><span class="p-marca-sub">Painel de atendimento da WXN</span></span>
+                  <span class="p-quem"><span class="p-quem-rotulo">Atendendo como</span><span class="p-select">Ana Lima</span></span>
+                </div>
+                <div class="p-pagina p-pagina-conversa">
+                  <span class="p-voltar">‹ Voltar para a fila</span>
+                  <div class="p-titulo"><b>Conversa com ••• 5172</b><span class="p-botao-sec">Transferir</span></div>
+                  <span class="p-selo">Em atendimento com Ana Lima</span>
+                  <div class="p-grade">
+                    <div class="p-historico">
+                      <ol class="p-mensagens">
+                        <li class="p-msg p-de-cliente"><small><b>Cliente</b> às 14:32</small><span>Trocar por um novo</span></li>
+                        <li class="p-msg p-de-bot"><small><b>Tino</b> às 14:32</small><span>Posso abrir a solicitação agora? Um atendente confere as informações e te envia o código de postagem.</span></li>
+                        <li class="p-msg p-de-cliente"><small><b>Cliente</b> às 14:32</small><span>Sim, pode abrir</span></li>
+                        <li class="p-marco">O Tino passou o caso para atendimento humano às 14:32. O cliente pediu um atendente.</li>
+                        <li class="p-msg p-de-bot p-com-resumo"><small><b>Tino</b> às 14:32</small><span>Pronto, solicitação aberta!
+
+Resumo para o atendente:
+• Assunto: Produto com defeito
+• Pedido: 104827
+• Problema: Chegou quebrado ou amassado
+• Foto: enviada
+• Prefere: Trocar por um novo</span></li>
+                      </ol>
+                      <div class="p-resposta"><b>Resposta ao cliente</b><span class="p-campo">Escreva a resposta ao cliente</span></div>
+                    </div>
+                    <dl class="p-ficha">
+                      <dt class="p-ficha-titulo">Sobre o caso</dt><dd></dd>
+                      <dt>Contato</dt><dd>••• 5172</dd>
+                      <dt>Motivo do encaminhamento</dt><dd>O cliente pediu um atendente</dd>
+                      <dt>Assumido</dt><dd>Às 14:33, por Ana Lima</dd>
+                      <dt>Consentimento (LGPD)</dt><dd>Aceito às 14:31</dd>
+                    </dl>
+                  </div>
+                </div>
+              </div>
+
+              <svg class="cursor" id="cursor" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 2.5 19.5 12l-6.8 1.6L9.6 20z" fill="#14213b" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+          <div class="monitor-pe"></div>
+        </div>
+
+        <div class="celular" id="celular">
+          <div class="celular-topo">
+            <img src="img/tino.png" alt="" width="32" height="32">
+            <div>
+              <p class="celular-nome">Tino · WXN</p>
+              <p class="celular-situacao" id="situacao" aria-hidden="true">Mande uma mensagem para começar</p>
+            </div>
+          </div>
+          <ol class="celular-mensagens" id="mensagens" aria-label="Conversa da simulação">
+            <li class="m" data-passo="1"><p class="balao do-cliente" data-digitado><span class="sr-only">Cliente: </span>oi</p></li>
+            <li class="m"><p class="balao do-tino"><span class="sr-only">Tino: </span>Olá! Eu sou o Tino, o assistente virtual da WXN. Você está falando com um robô. Para te atender preciso registrar o seu número e o conteúdo desta conversa. Posso continuar?</p></li>
+            <li class="m opcoes" aria-hidden="true"><span class="chip" data-escolhida>Sim</span><span class="chip">Não</span></li>
+            <li class="m"><p class="balao do-cliente"><span class="sr-only">Cliente: </span>Sim</p></li>
+            <li class="m"><p class="balao do-tino"><span class="sr-only">Tino: </span>Obrigado! Agora posso te ajudar.
+
+Sobre o que você quer falar?</p></li>
+            <li class="m opcoes" aria-hidden="true"><span class="chip">Acompanhar um pedido</span><span class="chip">Produto com defeito</span><span class="chip">Trocar um produto</span><span class="chip">Cancelar uma compra</span><span class="chip">Pagamento</span><span class="chip">Falar com um atendente</span></li>
+            <li class="m"><p class="balao do-cliente" data-digitado><span class="sr-only">Cliente: </span>meu pedido chegou quebrado</p></li>
+
+            <li class="m" data-passo="2"><p class="balao do-tino"><span class="sr-only">Tino: </span>Sinto muito por isso! Vou te ajudar a resolver. Qual é o número do pedido? Ele está no e-mail de confirmação da compra.</p></li>
+            <li class="m"><p class="balao do-cliente" data-digitado><span class="sr-only">Cliente: </span>104827</p></li>
+            <li class="m"><p class="balao do-tino"><span class="sr-only">Tino: </span>O que aconteceu com o produto?</p></li>
+            <li class="m opcoes" aria-hidden="true"><span class="chip" data-escolhida>Chegou quebrado ou amassado</span><span class="chip">Não funciona direito</span><span class="chip">Veio diferente do que comprei</span></li>
+            <li class="m"><p class="balao do-cliente"><span class="sr-only">Cliente: </span>Chegou quebrado ou amassado</p></li>
+            <li class="m"><p class="balao do-tino"><span class="sr-only">Tino: </span>Pode me mandar uma foto do produto e da embalagem? Ela ajuda a resolver mais rápido.</p></li>
+            <li class="m opcoes" aria-hidden="true"><span class="chip" data-escolhida>Enviar foto</span><span class="chip">Não consigo enviar agora</span></li>
+            <li class="m"><p class="balao do-cliente balao-foto"><span class="sr-only">Cliente envia uma foto do produto.</span>
+              <svg viewBox="0 0 160 100" width="160" height="100" aria-hidden="true"><rect width="160" height="100" rx="8" fill="#c9d6ef"/><path d="M48 38 80 24l32 14v32L80 84 48 70z" fill="#e9c98f" stroke="#9a7440" stroke-width="2" stroke-linejoin="round"/><path d="M48 38 80 52l32-14M80 52v32" fill="none" stroke="#9a7440" stroke-width="2" stroke-linejoin="round"/><path d="m90 58 5 6-4 5 6 7" fill="none" stroke="#14213b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </p></li>
+            <li class="m"><p class="balao do-tino"><span class="sr-only">Tino: </span>Recebi a foto, obrigado!
+
+Como você prefere resolver?</p></li>
+            <li class="m opcoes" aria-hidden="true"><span class="chip" data-escolhida>Trocar por um novo</span><span class="chip">Receber o dinheiro de volta</span></li>
+            <li class="m"><p class="balao do-cliente"><span class="sr-only">Cliente: </span>Trocar por um novo</p></li>
+            <li class="m"><p class="balao do-tino"><span class="sr-only">Tino: </span>Funciona assim:
+1. Embale o produto, de preferência na caixa original, com os acessórios e o manual.
+2. Você recebe por e-mail um código de postagem, sem custo.
+3. Leve o pacote a uma agência dos Correios em até 7 dias.
+4. Quando o produto chegar, fazemos a troca ou o reembolso em até 5 dias úteis.
+
+Posso abrir a solicitação agora? Um atendente confere as informações e te envia o código de postagem.</p></li>
+            <li class="m opcoes" aria-hidden="true"><span class="chip" data-escolhida>Sim, pode abrir</span><span class="chip">Agora não</span></li>
+            <li class="m"><p class="balao do-cliente"><span class="sr-only">Cliente: </span>Sim, pode abrir</p></li>
+
+            <li class="m" data-passo="3"><div class="balao do-tino"><p><span class="sr-only">Tino: </span>Pronto, solicitação aberta!
+
+Um atendente vai continuar daqui, com esta conversa e o resumo abaixo. Você não precisa repetir nada.</p>
+              <dl class="resumo" id="resumo-origem">
+                <dt class="resumo-titulo">Resumo para o atendente</dt><dd></dd>
+                <dt>Assunto</dt><dd>Produto com defeito</dd>
+                <dt>Pedido</dt><dd>104827</dd>
+                <dt>Problema</dt><dd>Chegou quebrado ou amassado</dd>
+                <dt>Foto</dt><dd>enviada</dd>
+                <dt>Prefere</dt><dd>Trocar por um novo</dd>
+              </dl>
+            </div></li>
+          </ol>
+          <div class="celular-envio" aria-hidden="true">
+            <span class="celular-campo"><span id="digitando"></span><span class="celular-dica" id="dica">Mensagem</span></span>
+            <span class="celular-enviar"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></span>
+          </div>
+        </div>
+
+        <!-- O resumo que viaja do celular ate a fila. -->
+        <div class="resumo resumo-voo" id="resumo-voo" aria-hidden="true">
+          <p class="resumo-titulo">Resumo para o atendente</p>
+          <p><span>Pedido</span> 104827 · <span>Problema</span> Chegou quebrado ou amassado · <span>Foto</span> enviada · <span>Prefere</span> Trocar por um novo</p>
+        </div>
+
+        <p class="sr-only">No painel da equipe, o caso entra na fila com o motivo “O cliente pediu um atendente” e o resumo do pedido. A atendente Ana Lima assume o caso e abre a conversa, com todo o histórico e o resumo, sem precisar perguntar nada de novo.</p>
+      </div>
+
+      <div class="controles">
+        <ol class="passos" id="passos">
+          <li><button type="button" data-passo="1"><span class="passo-num">1</span><span class="passo-texto"><b>O cliente escreve do jeito dele</b><span>Aceita o aviso de privacidade e conta o problema com as próprias palavras.</span></span><span class="passo-barra" aria-hidden="true"></span></button></li>
+          <li><button type="button" data-passo="2"><span class="passo-num">2</span><span class="passo-texto"><b>O Tino conduz</b><span>Pede o número do pedido, o que aconteceu, uma foto e como o cliente prefere resolver.</span></span><span class="passo-barra" aria-hidden="true"></span></button></li>
+          <li><button type="button" data-passo="3"><span class="passo-num">3</span><span class="passo-texto"><b>O caso chega com resumo</b><span>A conversa entra na fila do painel com as informações já organizadas.</span></span><span class="passo-barra" aria-hidden="true"></span></button></li>
+          <li><button type="button" data-passo="4"><span class="passo-num">4</span><span class="passo-texto"><b>A equipe assume</b><span>Quem atende abre o caso com o histórico e o resumo, sem perguntar tudo de novo.</span></span><span class="passo-barra" aria-hidden="true"></span></button></li>
+        </ol>
+        <div class="controles-linha">
+          <p class="legenda">Simulação com as mensagens reais do Tino. O cliente e o pedido são fictícios.</p>
+          <button type="button" class="botao-sec" id="tocar" hidden>Pausar</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="passagem" aria-labelledby="passagem-titulo">
+      <h2 id="passagem-titulo">O que a equipe recebe faz toda a diferença</h2>
+      <p class="secao-intro">Quando um robô não resolve, o comum é o caso chegar ao atendente só com “quer falar com alguém”. Aí o cliente explica tudo de novo. O Tino faz as perguntas que a equipe faria e entrega as respostas organizadas.</p>
+      <div class="comparacao">
+        <figure class="lado lado-sem">
+          <figcaption>Como um caso costuma chegar</figcaption>
+          <div class="caso-exemplo">
+            <p class="caso-exemplo-motivo">Cliente quer falar com um atendente</p>
+            <p class="caso-exemplo-nota">Número do pedido, o problema, a foto e o que o cliente quer: tudo precisa ser perguntado de novo.</p>
+          </div>
+        </figure>
+        <figure class="lado lado-com">
+          <figcaption>Como o Tino entrega o mesmo caso</figcaption>
+          <dl class="resumo resumo-grande">
+            <dt class="resumo-titulo">Resumo para o atendente</dt><dd></dd>
+            <dt>Assunto</dt><dd>Produto com defeito</dd>
+            <dt>Pedido</dt><dd>104827</dd>
+            <dt>Problema</dt><dd>Chegou quebrado ou amassado</dd>
+            <dt>Foto</dt><dd>enviada</dd>
+            <dt>Prefere</dt><dd>Trocar por um novo</dd>
+          </dl>
+        </figure>
+      </div>
+    </section>
+
+    <section class="conduz" aria-labelledby="conduz-titulo">
+      <h2 id="conduz-titulo">Cinco atendimentos que o Tino leva do começo ao fim</h2>
+      <p class="secao-intro">O cliente pode escolher no menu ou escrever do jeito dele. Estas são algumas frases que o Tino já entende.</p>
+      <ul class="assuntos">
+        <li><h3>Acompanhar um pedido</h3><p class="frases"><q>meu pedido está atrasado</q><q>onde está meu pedido</q><q>cadê meu pedido</q></p></li>
+        <li><h3>Produto com defeito</h3><p class="frases"><q>meu pedido chegou quebrado</q><q>o produto não funciona</q><q>chegou danificado</q></p></li>
+        <li><h3>Trocar um produto</h3><p class="frases"><q>quero trocar um produto</q><q>trocar o tamanho</q><q>trocar a cor</q></p></li>
+        <li><h3>Cancelar uma compra</h3><p class="frases"><q>quero cancelar minha compra</q><q>cancelar o pedido</q></p></li>
+        <li><h3>Pagamento</h3><p class="frases"><q>fui cobrado duas vezes</q><q>segunda via do boleto</q><q>meu pagamento não foi aprovado</q></p></li>
+      </ul>
+      <p class="conduz-base">Ele também responde dúvidas rápidas da base de conhecimento da WXN, como o prazo para troca, o rastreio do pedido e as formas de pagamento.</p>
+    </section>
+
+    <section class="confianca" aria-labelledby="confianca-titulo">
+      <h2 id="confianca-titulo">Feito para não inventar</h2>
+      <div class="garantias">
+        <article>
+          <h3>Quando não tem certeza, ele diz</h3>
+          <p>Se a pergunta não bate com nada que ele conhece, o Tino não arrisca uma resposta. Ele avisa e passa o caso adiante:</p>
+          <blockquote>“Não tenho certeza sobre esse caso e prefiro não te dar uma resposta errada. Vou te passar para um atendente, com o histórico desta conversa.”</blockquote>
+        </article>
+        <article>
+          <h3>Pede permissão antes de começar</h3>
+          <p>Na primeira conversa, o Tino se apresenta como robô e pede o aceite para registrar o número e a conversa, como pede a LGPD. No painel, o número do cliente aparece mascarado.</p>
+        </article>
+        <article>
+          <h3>Uma pessoa está sempre a um toque</h3>
+          <p>“Falar com um atendente” está no menu. Casos que chegam fora do expediente esperam na fila com o motivo anotado, e a equipe pode transferir um caso para quem entende do assunto.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="onde" aria-labelledby="onde-titulo">
+      <h2 id="onde-titulo">No WhatsApp do cliente, no navegador da equipe</h2>
+      <dl class="canais">
+        <div>
+          <dt>WhatsApp</dt>
+          <dd>Pela API oficial da Meta. A integração está pronta e testada. Para atender os clientes, falta conectar o número de WhatsApp da WXN.</dd>
+        </div>
+        <div>
+          <dt>Painel da equipe</dt>
+          <dd>Fila, “Meus casos”, conversa e transferência, direto no navegador. Não precisa instalar nada.</dd>
+        </div>
+        <div>
+          <dt>Simulador</dt>
+          <dd>Uma página que faz o papel do WhatsApp e usa o mesmo serviço. É onde você conversa com o Tino hoje.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="perguntas" id="perguntas" aria-labelledby="perguntas-titulo">
+      <h2 id="perguntas-titulo">Perguntas frequentes</h2>
+      <div class="lista-perguntas">
+        <details>
+          <summary>O Tino substitui a equipe de atendimento?</summary>
+          <p>Não. Ele resolve o que é frequente e organiza o resto. Tudo o que precisa de uma pessoa vai para a fila do painel, com o histórico e o resumo.</p>
+        </details>
+        <details>
+          <summary>E se o Tino não souber responder?</summary>
+          <p>Ele avisa o cliente que prefere não arriscar e passa o caso para um atendente. No painel, o motivo aparece como “O Tino não teve certeza da resposta”.</p>
+        </details>
+        <details>
+          <summary>O cliente consegue falar com uma pessoa quando quiser?</summary>
+          <p>Sim. “Falar com um atendente” é uma das opções do menu, e o caso entra na fila com o motivo “O cliente pediu um atendente”.</p>
+        </details>
+        <details>
+          <summary>O que acontece se o cliente errar ou não entender uma pergunta?</summary>
+          <p>O Tino explica de novo e mostra as opções. Depois de três tentativas sem resposta certa, ele passa o caso para uma pessoa em vez de insistir.</p>
+        </details>
+        <details>
+          <summary>Como os dados do cliente são tratados?</summary>
+          <p>O Tino só continua depois que o cliente aceita o aviso de privacidade. No painel, a equipe vê o número mascarado, e o aceite fica registrado na ficha do caso.</p>
+        </details>
+        <details>
+          <summary>Quem fez o Tino?</summary>
+          <p>O Grupo 10 da CESAR School, na disciplina Projetos 3, para a WXN. O código está no <a href="https://github.com/marcelof0nseca/chatbot">GitHub</a>.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="chamada" aria-labelledby="chamada-titulo">
+      <h2 id="chamada-titulo">Converse com o Tino agora</h2>
+      <p>O simulador usa o mesmo serviço que atende pelo WhatsApp. Abra o painel em outra aba para ver o seu caso chegar na fila.</p>
+      <div class="acoes">
+        <a class="botao botao-claro" href="simulador.html">Conversar com o Tino</a>
+        <a class="botao-texto botao-texto-claro" href="index.html" target="_blank" rel="noopener">Abrir o painel da equipe</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <span class="logo"><img src="img/tino.png" alt="" width="24" height="24"><span>Tino</span></span>
+    <p>Projeto do Grupo 10 da CESAR School para a WXN, em Projetos 3, 2026.</p>
+    <a href="https://github.com/marcelof0nseca/chatbot">Código no GitHub</a>
+  </footer>
+
+  <script src="js/vendor/gsap.min.js" defer></script>
+  <script src="js/conheca.js?v=1" defer></script>
+</body>
+</html>
