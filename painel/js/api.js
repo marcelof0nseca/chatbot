@@ -1,7 +1,13 @@
 // Comunicacao com o back-end do Tino e utilidades comuns as duas telas.
 
-/** Endereco do back-end. Para apontar para outro servidor, defina window.TINO_API antes deste script. */
-export const API = window.TINO_API ?? "http://localhost:8080";
+/**
+ * Endereco do back-end. Em desenvolvimento o painel roda na porta 5500 (ou aberto
+ * como arquivo) e o back-end na 8080. Publicado, o proprio back-end serve o
+ * painel: a API fica no mesmo endereco da pagina. Para apontar para outro
+ * servidor, defina window.TINO_API antes deste script.
+ */
+const EM_DESENVOLVIMENTO = location.protocol === "file:" || location.port === "5500";
+export const API = window.TINO_API ?? (EM_DESENVOLVIMENTO ? "http://localhost:8080" : location.origin);
 
 /** Erro de uma chamada: status 0 quando nem chegou ao servidor. */
 export class ErroDaApi extends Error {

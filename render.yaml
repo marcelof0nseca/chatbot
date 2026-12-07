@@ -1,0 +1,21 @@
+# Deploy no Render (https://render.com): New → Blueprint → este repositorio.
+# Um servico so: o back-end, que tambem serve o painel e o simulador.
+services:
+  - type: web
+    name: tino-grupo10
+    runtime: docker
+    plan: free
+    branch: main
+    autoDeploy: true
+    healthCheckPath: /api/health
+    envVars:
+      # Console do banco desligado: o endereco e publico.
+      - key: SPRING_H2_CONSOLE_ENABLED
+        value: "false"
+      # Sem o SQL de cada consulta no log.
+      - key: SPRING_JPA_SHOW_SQL
+        value: "false"
+      # WhatsApp desligado. Para ligar, preencha as variaveis WHATSAPP_* no painel
+      # do Render (nunca neste arquivo) e troque para "true".
+      - key: WHATSAPP_ATIVO
+        value: "false"
