@@ -149,7 +149,8 @@ ficam só em variáveis de ambiente, nunca no repositório.
 O Tino também roda na nuvem, no plano gratuito do [Render](https://render.com),
 num serviço só: o back-end serve o painel e o simulador no mesmo endereço.
 
-- **Endereço:** **[link do Render]** (`/` é o painel, `/simulador.html` o simulador)
+- **Endereço:** **https://tino-grupo10.onrender.com** (`/` é o painel,
+  `/simulador.html` o simulador e `/conheca.html` a página de apresentação)
 - **Como foi publicado:** no Render, *New → Blueprint* com este repositório. O
   [render.yaml](render.yaml) cria o serviço, e o [Dockerfile](Dockerfile) compila
   e roda o Tino. A cada push na `main`, o Render publica de novo.

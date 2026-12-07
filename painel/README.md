@@ -8,6 +8,7 @@ que o atendente da WXN usa para ver a fila e as conversas encaminhadas pelo Tino
 | `index.html` | Tela 6, fila de atendimento | `GET /api/fila`, `GET /api/fila/resumo`, `POST /api/fila/{id}/assumir`, `GET /api/atendentes` |
 | `conversa.html?ticket={id}` | Tela 7, conversa assumida | `GET /api/fila/{id}/conversa`, `POST /api/fila/{id}/assumir` |
 | `simulador.html` | Simulador do cliente: faz o papel do WhatsApp para criar casos na hora | `POST /api/simulador/mensagens`, `GET /api/simulador/conversa` |
+| `conheca.html` | Página de apresentação do Tino, com a simulação de um atendimento (celular do cliente e painel da equipe). Os textos do Tino são os do fluxo "Produto com defeito"; se ele mudar no `TinoConfig`, atualize a página | Nenhuma: é estática. Usa o GSAP, copiado em `js/vendor/` |
 
 ## Como rodar
 
