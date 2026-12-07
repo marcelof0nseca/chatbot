@@ -1,0 +1,8 @@
+target
+data
+.git
+.idea
+.vscode
+.playwright-mcp
+*.log
+docs

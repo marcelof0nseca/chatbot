@@ -69,6 +69,10 @@ usa a porta 5500.
 
 Abra **http://localhost:5500/index.html** no navegador.
 
+Atalho: com o back-end no ar, o painel também abre direto em
+**http://localhost:8080/**, sem o segundo terminal. O caminho pela porta 5500
+continua valendo, e é o que o roteiro abaixo usa.
+
 ### 5. As duas histórias, numa sessão
 
 Do cliente ao atendente que recebe a transferência, com um caso criado na hora:
@@ -139,6 +143,22 @@ pelo WhatsApp, com o número de teste gratuito da Meta, siga
 [docs/whatsapp.md](docs/whatsapp.md): criar o App na Meta, subir o back-end com
 as variáveis `WHATSAPP_*` e abrir um túnel com o ngrok. Token e chave secreta
 ficam só em variáveis de ambiente, nunca no repositório.
+
+### Versão publicada (Render)
+
+O Tino também roda na nuvem, no plano gratuito do [Render](https://render.com),
+num serviço só: o back-end serve o painel e o simulador no mesmo endereço.
+
+- **Endereço:** **[link do Render]** (`/` é o painel, `/simulador.html` o simulador)
+- **Como foi publicado:** no Render, *New → Blueprint* com este repositório. O
+  [render.yaml](render.yaml) cria o serviço, e o [Dockerfile](Dockerfile) compila
+  e roda o Tino. A cada push na `main`, o Render publica de novo.
+- **Plano gratuito:** depois de 15 minutos sem uso o serviço dorme, e o primeiro
+  acesso leva cerca de 1 minuto para acordar. Abra o endereço uns minutos antes
+  de uma apresentação.
+- **Os dados não ficam guardados:** a cada reinício o banco volta aos casos de
+  exemplo. Para guardar de verdade, o plano é o PostgreSQL de
+  [docs/ambientes.md](docs/ambientes.md).
 
 ### API
 

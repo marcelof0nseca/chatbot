@@ -100,13 +100,20 @@ As origens vêm do `application.properties` e não do código, permitindo acresc
 | CORS — origem autorizada | `Access-Control-Allow-Origin: http://localhost:5500` |
 | CORS — origem não autorizada | `HTTP 403` (bloqueado) |
 
-### 4.2 Nuvem — planejado
+### 4.2 Nuvem
 
-| Camada | Plataforma |
-|---|---|
-| Backend | Render — Web Service (plano gratuito) |
-| Banco de dados | Render PostgreSQL gerenciado |
-| Dashboard | GitHub Pages |
+**Publicado (dezembro de 2026):** um Web Service no Render, plano gratuito,
+criado pelo [render.yaml](../render.yaml) e montado pelo [Dockerfile](../Dockerfile).
+Para simplificar a primeira publicação, o desenho abaixo foi ajustado em dois pontos:
+
+| Camada | Planejado | Publicado |
+|---|---|---|
+| Backend | Render — Web Service | Render — Web Service, em Docker |
+| Banco de dados | Render PostgreSQL gerenciado | H2 dentro do serviço: volta aos dados de exemplo a cada reinício |
+| Dashboard | GitHub Pages | Servido pelo próprio back-end (`spring.web.resources.static-locations`), no mesmo endereço: dispensa CORS |
+
+O PostgreSQL continua sendo o próximo passo para guardar as conversas de verdade.
+O que segue é o desenho original.
 
 O Render foi escolhido por conectar direto ao repositório GitHub, fazendo deploy automático a cada `push` na `main`, e por oferecer o PostgreSQL gerenciado na mesma plataforma.
 
